@@ -29,8 +29,6 @@
 .
 ├── backend/       # API Express và mã nguồn máy chủ
 ├── frontend/      # Ứng dụng Vue/Vite
-├── TaiLieu/       # Tài liệu đồ án
-├── BC.md          # Báo cáo đồ án
 └── README.md
 ```
 
@@ -45,7 +43,7 @@
 Thay `YOUR_GITHUB_USERNAME` và `YOUR_REPOSITORY` bằng tài khoản và tên repository thực tế. Repository hiện chưa có GitHub remote được cấu hình trong bản làm việc này.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY.git
+git clone ttps://github.com/binhb2306518/B2306518_Nguyen_Thanh_Binh_BAITAPLON.git
 cd YOUR_REPOSITORY
 ```
 
