@@ -1,0 +1,131 @@
+:root {
+    --mau-chinh: #0f4c5c;
+    --mau-chinh-nhat: #1b6b7a;
+    --mau-nhan: #e38b29;
+    --mau-nhan-sang: #f59e0b;
+    --mau-nen: #f8fafc;
+    --mau-the: #ffffff;
+    --do-bong-mem: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--mau-nen);
+    color: #1e293b;
+    margin: 0;
+}
+
+.bg-chinh {
+    background-color: var(--mau-chinh) !important;
+}
+
+.text-chinh {
+    color: var(--mau-chinh) !important;
+}
+
+.btn-chinh {
+    background-color: var(--mau-chinh);
+    border-color: var(--mau-chinh);
+    color: #fff;
+}
+
+.btn-chinh:hover {
+    background-color: var(--mau-chinh-nhat);
+    border-color: var(--mau-chinh-nhat);
+    color: #fff;
+}
+
+.btn-nhan {
+    background-color: var(--mau-nhan);
+    border-color: var(--mau-nhan);
+    color: #fff;
+    font-weight: 600;
+}
+
+.btn-nhan:hover {
+    background-color: var(--mau-nhan-sang);
+    border-color: var(--mau-nhan-sang);
+    color: #fff;
+}
+
+.the-mem {
+    background: var(--mau-the);
+    border: 1px solid rgba(15, 76, 92, 0.08);
+    border-radius: 16px;
+    box-shadow: var(--do-bong-mem);
+}
+
+/* Book Card Hover */
+.the-sach {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(15, 76, 92, 0.08);
+}
+
+.the-sach:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 30px -10px rgba(15, 76, 92, 0.15);
+}
+
+.the-sach .anh-bia-khung {
+    overflow: hidden;
+    aspect-ratio: 3 / 4;
+    background: #e2e8f0;
+}
+
+.the-sach .anh-bia-khung img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.the-sach:hover .anh-bia-khung img {
+    transform: scale(1.04);
+}
+
+/* Page Transition */
+.chuyen-trang-enter-active,
+.chuyen-trang-leave-active {
+    transition: opacity 0.22s ease-out, transform 0.22s ease-out;
+}
+
+.chuyen-trang-enter-from {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.chuyen-trang-leave-to {
+    opacity: 0;
+    transform: translateY(-8px);
+}
+
+/* Skeleton Loading */
+.khung-xuong {
+    background: linear-gradient(90deg, #e2e8f0 25%, #f1f5f9 50%, #e2e8f0 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s infinite;
+    border-radius: 8px;
+}
+
+@keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.badge-vip {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: #fff;
+    font-weight: 700;
+}
+
+@keyframes nhay-canh-bao {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.55; }
+}
+
+.canh-bao-nhap-nhay {
+    animation: nhay-canh-bao 1.5s infinite;
+}
